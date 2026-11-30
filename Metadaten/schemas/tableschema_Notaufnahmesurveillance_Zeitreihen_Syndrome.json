@@ -12,7 +12,7 @@
     {
       "name": "ed_type",
       "type": "string",
-      "description": "Notaufnahmetyp (`all`: alle Notaufnahmen, `central`: Zentrale Notaufnahme, _pediatric_: Kindernotaufnahme)",
+      "description": "Notaufnahmetyp (`all`: alle Notaufnahmen, `central`: Zentrale Notaufnahme, `pediatric`: Kindernotaufnahme)",
       "missingValues": [
         ""
       ],
@@ -67,7 +67,7 @@
     {
       "name": "relative_cases",
       "type": "number",
-      "description": "Relativer Anteil Notaufnahmevorstellungen an diesem Tag mit gegebenem Syndrom an allen Notaufnahmevorstellungen in gegebenen Notaufnahmen von gegebenem Typ",
+      "description": "Relativer Anteil der Notaufnahmevorstellungen an diesem Tag mit gegebenem Syndrom an allen Notaufnahmevorstellungen in gegebenen Notaufnahmen von gegebenem Typ",
       "missingValues": [
         ""
       ],
@@ -78,7 +78,7 @@
     {
       "name": "relative_cases_7day_ma",
       "type": "number",
-      "description": "Gleitender 7-Tage Durchschnitt des relativen Anteil von Fällen des Syndroms an den Gesamtvorstellungen",
+      "description": "Gleitender 7-Tage-Durchschnitt des relativen Anteils von Fällen des Syndroms an den Gesamtvorstellungen",
       "missingValues": [
         "",
         "NA"
