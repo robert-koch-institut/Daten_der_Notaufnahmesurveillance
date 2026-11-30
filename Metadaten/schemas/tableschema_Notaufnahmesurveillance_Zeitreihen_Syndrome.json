@@ -48,7 +48,7 @@
     {
       "name": "syndrome",
       "type": "string",
-      "description": "Syndromdefinitionen für akute respiratorische Erkrankungen (ARE/ARI), schwere akute respiratorische Infektionen (SARI) und grippeähnliche Erkrankungen (Influenza-like-illness, ILI), siehe [Boender et al. 2022](https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2022.27.27.2100865?TRACK=RSS). Für gastrointestinale Infektionen (GI) siehe [Baum et al. 2023](https://doi.org/10.1101/2023.11.28.23298985). Für hitzeassoziierte Notaufnahmevorstellungen siehe [Heimrath et al. 2026](https://doi.org/10.2196/82267). ",
+      "description": "Syndromdefinitionen für akute respiratorische Erkrankungen (ARE/ARI), schwere akute respiratorische Infektionen (SARI), Respiratorische Synzytial-Virus-Infektionen (RSV) und grippeähnliche Erkrankungen (Influenza-like-illness, ILI), siehe [Boender et al. 2022](https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2022.27.27.2100865?TRACK=RSS). Für gastrointestinale Infektionen (GI) siehe [Baum et al. 2023](https://doi.org/10.1101/2023.11.28.23298985). Für hitzeassoziierte Notaufnahmevorstellungen siehe [Heimrath et al. 2026](https://doi.org/10.2196/82267). ",
       "missingValues": [
         ""
       ],
@@ -59,7 +59,8 @@
           "ILI",
           "COVID",
           "GI",
-          "HEAT"
+          "HEAT",
+          "RSV"
         ]
       }
     },
