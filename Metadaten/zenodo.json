@@ -1,6 +1,6 @@
 {
   "title": "Daten der Notaufnahmesurveillance",
-  "description": "<p>Der Datensatz \"Daten der Notaufnahmesurveillance\" wird durch das Robert Koch-Institut und die Betreiber der AKTIN-Infrastruktur und des Notaufnahmeregisters bereitgestellt. Der Datensatz beinhaltet aggregierte Routinedaten aus deutschen Notaufnahmen zur syndromischen Überwachung von akuten Erkrankungen. Dazu zählen grippeähnliche Erkrankungen (ILI), Coronavirus-Erkrankungen (COVID-19), akute respiratorische Erkrankungen (ARE), gastrointestinale Infektionen (GI) und schwere akute respiratorische Infektionen (SARI), sowie hitzeassoziierte Notaunfahmevorstellungen (HEAT). Dabei wird der relative Anteil dieser Erkrankungen an der Gesamtzahl der Notaufnahmevorstellungen sowie die berechneten Erwartungswerte und Prädiktionsintervalle ausgewiesen. Die Daten sind nach Notaufnahmetypen und Altersgruppen aggregiert. Damit bietet der Datensatz eine wertvolle Ressource für die Forschung im Bereich der Notfallmedizin und der Überwachung akuter Gesundheitsereignisse in Deutschland.</p>",
+  "description": "<p>Der Datensatz \"Daten der Notaufnahmesurveillance\" wird durch das Robert Koch-Institut und die Betreiber der AKTIN-Infrastruktur und des Notaufnahmeregisters bereitgestellt. Der Datensatz beinhaltet aggregierte Routinedaten aus deutschen Notaufnahmen zur syndromischen Überwachung von akuten Erkrankungen. Dazu zählen grippeähnliche Erkrankungen (ILI), Coronavirus-Erkrankungen (COVID-19), akute respiratorische Erkrankungen (ARE), schwere akute respiratorische Infektionen (SARI), Respiratorische Synzytial-Virus-Infektionen (RSV) und  gastrointestinale Infektionen (GI) sowie hitzeassoziierte Notaufnahmevorstellungen (HEAT). Dabei werden der relative Anteil dieser Erkrankungen an der Gesamtzahl der Notaufnahmevorstellungen sowie die berechneten Erwartungswerte und Prädiktionsintervalle ausgewiesen. Die Daten sind nach Notaufnahmetypen und Altersgruppen aggregiert. Damit bietet der Datensatz eine wertvolle Ressource für die Forschung im Bereich der Notfallmedizin und der Überwachung akuter Gesundheitsereignisse in Deutschland.</p>",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "CC-BY-4.0",
@@ -59,30 +59,30 @@
     },
     {
       "name": "Walcher, Felix",
-      "affiliation": "Otto-von-Guericke Universität Magdeburg",
+      "affiliation": "Otto-von-Guericke-Universität Magdeburg",
       "type": "Researcher"
     },
     {
       "name": "Schirrmeister, Wiebke",
-      "affiliation": "Otto-von-Guericke Universität Magdeburg",
+      "affiliation": "Otto-von-Guericke-Universität Magdeburg",
       "type": "Researcher",
       "orcid": "0000-0003-1861-8741"
     },
     {
       "name": "Drynda, Susanne",
-      "affiliation": "Otto-von-Guericke Universität Magdeburg",
+      "affiliation": "Otto-von-Guericke-Universität Magdeburg",
       "type": "Researcher",
       "orcid": "0000-0002-5992-7578"
     },
     {
       "name": "Otto, Ronny",
-      "affiliation": "Otto-von-Guericke Universität Magdeburg",
+      "affiliation": "Otto-von-Guericke-Universität Magdeburg",
       "type": "Researcher",
       "orcid": "0000-0002-5914-1129"
     },
     {
       "name": "Ehrentreich, Saskia",
-      "affiliation": "Otto-von-Guericke Universität Magdeburg",
+      "affiliation": "Otto-von-Guericke-Universität Magdeburg",
       "type": "Researcher",
       "orcid": "0000-0002-3434-8780"
     },
@@ -151,8 +151,8 @@
     "Extreme Heat"
   ],
   "subjects": [],
-  "publication_date": "2026-11-30",
-  "version": "2026-11-30",
+  "publication_date": "2026-12-01",
+  "version": "2026-12-01",
   "related_identifiers": [
     {
       "identifier": "https://github.com/robert-koch-institut/Daten_der_Notaufnahmesurveillance",
@@ -167,8 +167,8 @@
   ],
   "dates": [
     {
-      "start": "2026-11-30T00:00:00+01:00",
-      "end": "2026-11-30T00:00:00+01:00",
+      "start": "2026-12-01T00:00:00+01:00",
+      "end": "2026-12-01T00:00:00+01:00",
       "type": "Created",
       "description": "Date when the published data was created"
     }

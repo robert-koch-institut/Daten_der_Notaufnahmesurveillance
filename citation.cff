@@ -7,14 +7,14 @@ abstract: >-
   Der Datensatz beinhaltet aggregierte Routinedaten aus deutschen Notaufnahmen zur
   syndromischen Überwachung von akuten Erkrankungen. Dazu zählen grippeähnliche Erkrankungen
   (ILI), Coronavirus-Erkrankungen (COVID-19), akute respiratorische Erkrankungen (ARE),
-  gastrointestinale Infektionen (GI) und schwere akute respiratorische Infektionen
-  (SARI), sowie hitzeassoziierte Notaunfahmevorstellungen (HEAT). Dabei wird der relative
-  Anteil dieser Erkrankungen an der Gesamtzahl der Notaufnahmevorstellungen sowie
-  die berechneten Erwartungswerte und Prädiktionsintervalle ausgewiesen. Die Daten
-  sind nach Notaufnahmetypen und Altersgruppen aggregiert. Damit bietet der Datensatz
-  eine wertvolle Ressource für die Forschung im Bereich der Notfallmedizin und der
-  Überwachung akuter Gesundheitsereignisse in Deutschland.
-date-released: '2026-11-30'
+  schwere akute respiratorische Infektionen (SARI), Respiratorische Synzytial-Virus-Infektionen
+  (RSV) und  gastrointestinale Infektionen (GI) sowie hitzeassoziierte Notaufnahmevorstellungen
+  (HEAT). Dabei werden der relative Anteil dieser Erkrankungen an der Gesamtzahl der
+  Notaufnahmevorstellungen sowie die berechneten Erwartungswerte und Prädiktionsintervalle
+  ausgewiesen. Die Daten sind nach Notaufnahmetypen und Altersgruppen aggregiert.
+  Damit bietet der Datensatz eine wertvolle Ressource für die Forschung im Bereich
+  der Notfallmedizin und der Überwachung akuter Gesundheitsereignisse in Deutschland.
+date-released: '2026-12-01'
 keywords:
   - Notaufnahmesurveillance
   - Notaufnahmevorstellungen
@@ -51,8 +51,8 @@ keywords:
 message: Cite me!
 url: https://robert-koch-institut.github.io/Daten_der_Notaufnahmesurveillance
 license: CC-BY-4.0
-doi: 10.5281/zenodo.24683913
-version: '2026-11-30'
+doi: 10.5281/zenodo.24718075
+version: '2026-12-01'
 authors:
   - name: Robert Koch-Institut
     email: info@rki.de
