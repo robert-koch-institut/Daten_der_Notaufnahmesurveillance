@@ -14,15 +14,14 @@ Dokumentation
 <br> 
 
 **Beitragende**   
-[Michaela Diercke](https://orcid.org/0000-0002-4678-1813)&sup1;, [Madlen Schranz](https://orcid.org/0000-0002-2426-5770)&sup1;, [Birte Wagner](https://orcid.org/0000-0002-5725-3020)&sup2;, [Alexander Ullrich](https://orcid.org/0000-0002-4894-6124)&sup1;, [Linus Grabenhenrich](https://orcid.org/0000-0002-9300-6625)&sup3;, [Theresa Kocher](https://orcid.org/0000-0001-8958-4150)&sup2;, Felix Walcher&#8308;&#119058;&#8309;, [Wiebke Schirrmeister](https://orcid.org/0000-0003-1861-8741)&#8308;&#119058;&#8309;, [Susanne Drynda](https://orcid.org/0000-0002-5992-7578)&#8310;&#119058;&#8309;, [Ronny Otto](https://orcid.org/0000-0002-5914-1129)&#8308;&#119058;&#8309;, [Saskia Ehrentreich](https://orcid.org/0000-0002-3434-8780)&#8308;&#119058;&#8309;, Rainer Röhrig&#8311;&#119058;&#8309;, [Raphael Majeed](https://orcid.org/0000-0002-8260-8815)&#8311;&#119058;&#8309;, [Jonas Bienzeisler](https://orcid.org/0000-0003-3633-147X)&#8311;&#119058;&#8309;, [Alexander Kombeiz](https://orcid.org/0000-0001-9745-8576)&#8311;&#119058;&#8309;, & [Lukas Triefenbach](https://orcid.org/0000-0003-4124-1989)&#8311;&#119058;&#8309;
+[Michaela Diercke](https://orcid.org/0000-0002-4678-1813)&sup1;, [Madlen Schranz](https://orcid.org/0000-0002-2426-5770)&sup1;, [Birte Wagner](https://orcid.org/0000-0002-5725-3020)&sup2;, [Alexander Ullrich](https://orcid.org/0000-0002-4894-6124)&sup1;, [Linus Grabenhenrich](https://orcid.org/0000-0002-9300-6625)&sup3;, [Theresa Kocher](https://orcid.org/0000-0001-8958-4150)&sup2;, Felix Walcher&#8308;&#119058;&#8309;, [Wiebke Schirrmeister](https://orcid.org/0000-0003-1861-8741)&#8308;&#119058;&#8309;, [Susanne Drynda](https://orcid.org/0000-0002-5992-7578)&#8308;&#119058;&#8309;, [Ronny Otto](https://orcid.org/0000-0002-5914-1129)&#8308;&#119058;&#8309;, [Saskia Ehrentreich](https://orcid.org/0000-0002-3434-8780)&#8308;&#119058;&#8309;, Rainer Röhrig&#8310;&#119058;&#8309;, [Raphael Majeed](https://orcid.org/0000-0002-8260-8815)&#8310;&#119058;&#8309;, [Jonas Bienzeisler](https://orcid.org/0000-0003-3633-147X)&#8310;&#119058;&#8309;, [Alexander Kombeiz](https://orcid.org/0000-0001-9745-8576)&#8310;&#119058;&#8309;, & [Lukas Triefenbach](https://orcid.org/0000-0003-4124-1989)&#8310;&#119058;&#8309;
 
 &emsp;&emsp;&sup1; [Robert Koch-Institut](https://rki.de/) | [Fachgebiet 32](https://www.rki.de/fg32)  
 &emsp;&emsp;&sup2; [Robert Koch-Institut](https://rki.de/) | [Fachgebiet MF 2](https://www.rki.de/mf2)  
 &emsp;&emsp;&sup3; [Robert Koch-Institut](https://rki.de/) | [Abteilung MFI](https://www.rki.de/mfi)  
 &emsp;&emsp;&#8308; [Otto-von-Guericke-Universität Magdeburg](https://www.ovgu.de/) | [Medizinische Fakultät](https://www.med.ovgu.de/)  
 &emsp;&emsp;&#8309; [AKTIN Research Group](https://www.netzwerk-universitaetsmedizin.de/plattformen/aktin)  
-&emsp;&emsp;&#8310; [Otto-von-Guericke Universität Magdeburg](https://www.ovgu.de/) | [Medizinische Fakultät](https://www.med.ovgu.de/)  
-&emsp;&emsp;&#8311; [Universitätsklinik RWTH Aachen](https://www.ukaachen.de/) | [Institut für medizinische Informatik](https://www.ukaachen.de/kliniken-institute/institut-fuer-medizinische-informatik/imi-home/)
+&emsp;&emsp;&#8310; [Universitätsklinik RWTH Aachen](https://www.ukaachen.de/) | [Institut für medizinische Informatik](https://www.ukaachen.de/kliniken-institute/institut-fuer-medizinische-informatik/imi-home/)
 
 <br> 
 
