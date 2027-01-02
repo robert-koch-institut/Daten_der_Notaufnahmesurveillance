@@ -27,7 +27,7 @@ Dokumentation
 
 **Zitieren**  
 <!-- CITATION_START: {"citation_style": "apa", "markdown_style": "plain"} -->
-Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2027). Daten der Notaufnahmesurveillance [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25866623](https://doi.org/10.5281/zenodo.25866623)
+Robert Koch-Institut, & AKTIN-Infrastruktur und das Notaufnahmeregister. (2027). Daten der Notaufnahmesurveillance [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25897853](https://doi.org/10.5281/zenodo.25897853)
 <!-- CITATION_END -->
 
 
